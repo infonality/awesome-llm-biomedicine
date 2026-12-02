@@ -132,17 +132,22 @@ Protein sequence, structure, and design models. This section includes important 
 
 - [AfriMed-QA](https://github.com/afrimedqa/AfriMed-QA) - Pan-African, multispecialty benchmark for evaluating LLMs on African healthcare questions.
 - [AMEGA-LLM](https://github.com/DATEXIS/AMEGA-benchmark) - Guideline adherence. Open-ended clinical benchmark across 24 diagnostic scenarios in 13 specialties with physician-designed rubrics.
+- [BanTMedQA](https://huggingface.co/datasets/FaiyazAbdullah114708/BanTMedQA) - Open-ended medical QA with 196 questions in Bangla script, transliterated Bangla, and English; 97 include images. Gated under CC BY-NC-SA 4.0.
 - [BioASQ](https://bioasq.org/) - Biomedical question answering and retrieval benchmark; includes expert-annotated questions.
 - [BlueBERT benchmark suite](https://github.com/ncbi-nlp/BlueBERT) - Multiple tasks. NCBI benchmark suite for biomedical language understanding.
 - [BRIDGE](https://github.com/YLab-Open/BRIDGE) - Clinical text. Multilingual benchmark with 87 real-world tasks across nine languages and a continuously updated leaderboard.
+- [Clinical AI Benchmark Atlas (CABA)](https://huggingface.co/datasets/NYU-OLAB/CABA) - Registry of 58 healthcare LLM benchmarks with task labels and comparisons to real clinical query patterns; excludes original benchmark item text.
 - [HealthBench](https://openai.com/index/healthbench/) - Health conversations. 5,000 realistic multi-turn conversations graded with physician-created rubrics from 262 physicians across 60 countries.
+- [JHealthBench-L](https://github.com/horshohei/JHealthBench-L) - Clinician-reviewed Japanese localization of HealthBench with 79 patient-facing consultations, scoring rubrics adapted to Japan, and a translation-only baseline.
 - [LLMEval-Med](https://github.com/llmeval/LLMEval-Med) - Clinical evaluation. EMNLP 2025 benchmark of 2,996 questions from EHRs and expert-designed scenarios with physician-validated scoring.
+- [MedDecide-Bench](https://huggingface.co/datasets/abhinand/MedDecide-Bench) - Evaluates decision accuracy and calibration on 5,988 public-domain items with labels from structured ClinicalTrials.gov, PubMed, and openFDA records. MIMIC-IV evaluation sets are not included in the public release.
 - [MedNLI](https://github.com/jgc128/mednli) - Natural language inference in clinical text. Clinical-premise/hypothesis benchmark.
 - [MedQA (USMLE)](https://github.com/jind11/MedQA) - QA. 12.7K questions. US medical licensing exam questions.
 - [MedMCQA](https://github.com/MedMCQA/MedMCQA) - QA. 194K questions. Indian medical entrance exam MCQs.
+- [MedVAL-Bench](https://physionet.org/content/medval-bench/1.0.2/) - Physician-annotated factual errors and risk grades for 840 generated outputs across six medical text tasks. PhysioNet credentials required.
 - [MedXpertQA](https://github.com/TsinghuaC3I/MedXpertQA) - QA. 4,460 questions. Expert-level medical reasoning benchmark. ICML 2025. Text and multimodal subsets.
 - [MIMIC-III](https://physionet.org/content/mimiciii/1.4/) - Credentialed clinical notes and structured ICU data; access and required training apply.
-- [MIMIC-IV](https://physionet.org/content/mimiciv/) - Credentialed clinical notes and structured hospital/ICU data; access and required training apply.
+- [MIMIC-IV](https://physionet.org/content/mimiciv/) - Structured hospital and ICU data; deidentified discharge summaries and radiology reports are in the separate [MIMIC-IV-Note](https://physionet.org/content/mimic-iv-note/) module. Both require credentialed access and training.
 - [MMLU (medical subsets)](https://github.com/hendrycks/test) - MCQ. Medical subject subsets for broad knowledge evaluation.
 - [PubMedQA](https://github.com/pubmedqa/pubmedqa) - QA. Expert-labeled and unlabeled questions over PubMed abstracts.
 
@@ -152,7 +157,7 @@ Protein sequence, structure, and design models. This section includes important 
 - [ChemProt](https://github.com/ncbi-nlp/BLUE_Benchmark) - Chemical–protein relation extraction benchmark from BioCreative VI, with 1,820 PubMed abstracts.
 - [DDI Corpus](https://github.com/yardstick17/DDIExtraction) - Drug–drug interaction extraction. 792 documents.
 - [EU-ADR](https://github.com/mi-erasmusmc/EU-ADR-Corpus) - Drug–adverse-effect relations. 3,000 sentences.
-- [GAD (Genetic Association Database)](https://academic.oup.com/bioinformatics/article/25/18/2486/194116) - Gene–disease association extraction. 5,330+ sentences.
+- [GAD](https://huggingface.co/datasets/bigbio/gad) - Semi-automatically annotated corpus for gene–disease relation classification, derived from the Genetic Association Database.
 
 ### Genomics
 
