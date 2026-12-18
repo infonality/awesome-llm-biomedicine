@@ -135,6 +135,7 @@ Protein sequence, structure, and design models. This section includes important 
 - [BioASQ](https://bioasq.org/) - Biomedical question answering and retrieval benchmark; includes expert-annotated questions.
 - [BlueBERT benchmark suite](https://github.com/ncbi-nlp/BlueBERT) - Multiple tasks. NCBI benchmark suite for biomedical language understanding.
 - [BRIDGE](https://github.com/YLab-Open/BRIDGE) - Clinical text. Multilingual benchmark with 87 real-world tasks across nine languages and a continuously updated leaderboard.
+- [FDA MAUDE classification benchmark](https://gridlinegpu.com/benchmarks/fda-maude) - Medical device report coding. Codes FDA MAUDE adverse event narratives into event type, device problem (61 codes), patient problem (41 codes) and medical specialty (20 panels), scored against the codes as filed; 1,800 test reports from July–September 2026, gold labels from openFDA (public domain).
 - [HealthBench](https://openai.com/index/healthbench/) - Health conversations. 5,000 realistic multi-turn conversations graded with physician-created rubrics from 262 physicians across 60 countries.
 - [LLMEval-Med](https://github.com/llmeval/LLMEval-Med) - Clinical evaluation. EMNLP 2025 benchmark of 2,996 questions from EHRs and expert-designed scenarios with physician-validated scoring.
 - [MedNLI](https://github.com/jgc128/mednli) - Natural language inference in clinical text. Clinical-premise/hypothesis benchmark.
