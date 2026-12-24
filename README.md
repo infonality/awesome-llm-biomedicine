@@ -195,6 +195,7 @@ LLM-based agents and systems for clinical reasoning, therapeutic decision-making
 - [LabOS](https://github.com/zaixizhang/LabOS) - AI-XR co-scientist framework for biomedical research combining self-evolving agents, multimodal perception, and experimental tool orchestration.
 - [LEADS](https://github.com/Keiji-AI/LEADS) - Foundation model for medical literature search, study screening, and structured data extraction in systematic reviews.
 - [MedAgentGym](https://github.com/wshi83/MedAgentGym) - Training environment for code-centric biomedical reasoning agents, with executable tasks and verifiable feedback.
+- [MedResearch AI](https://medresearch-ai.org/) - Hosted biomedical research workspace with MedDiscovery for candidate mechanistic hypotheses and Hypothesis Hub for research discussion; free with registration, for independent scientific scrutiny.
 - [MedRAX](https://github.com/bowang-lab/MedRAX) - Medical reasoning agent for chest X-rays that orchestrates multimodal models and specialized imaging tools.
 - [STELLA](https://github.com/zaixizhang/STELLA) - Self-evolving biomedical research agent with multimodal planning, tool creation, and iterative skill improvement.
 - [TxAgent](https://github.com/mims-harvard/TxAgent) - Agent for therapeutic reasoning with access to a large biomedical tool universe; Harvard.
